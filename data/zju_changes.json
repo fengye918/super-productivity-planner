@@ -1,101 +1,161 @@
 {
-  "added": [
+  "added": [],
+  "updated": [
     {
-      "source_id": 1204494,
-      "course_id": 105089,
-      "course_name": "智能控制技术",
-      "course_code": "(2026-2027-1)-CSE3024M-0095027-1",
-      "title": "模糊控制作业",
-      "type": "homework",
-      "end_time": "2026-12-21T15:59:00Z",
-      "is_locked": false,
-      "detail_text": null,
-      "attachment_names": [
-        "模糊控制作业 - 2026-2027.pdf"
-      ],
-      "attachment_refs": [
-        {
-          "id": 23110171,
-          "upload_id": null,
-          "name": "模糊控制作业 - 2026-2027.pdf",
-          "filename": null,
-          "file_name": null,
-          "title": null,
-          "url": null,
-          "download_url": null,
-          "size": 137945,
-          "mime_type": null,
-          "content_type": null,
-          "type": "document",
-          "detected_name": "模糊控制作业 - 2026-2027.pdf"
-        }
-      ],
-      "attachment_contexts": [
-        {
-          "path": "$.uploads[0].name",
-          "filename": "模糊控制作业 - 2026-2027.pdf",
-          "container": {
-            "allow_aliyun_office_view": false,
-            "allow_download": true,
-            "allow_private_wps_office_view": true,
-            "audio": null,
-            "can_auto_relate_knowledge_node": false,
-            "created_at": "2026-11-29T08:58:19Z",
-            "created_by_id": 4238,
-            "deleted": false,
-            "enable_set_h5_courseware_completion": true,
-            "id": 23110171,
-            "is_cc_video": false,
-            "key": "636b39f5068271cea5ad72e8e4990384ef0b2643",
-            "link": null,
-            "name": "模糊控制作业 - 2026-2027.pdf",
-            "origin_allow_download": true,
-            "owner_id": 0,
-            "reference_id": 19015435,
-            "referenced_at": "2026-11-29T08:58:35Z",
-            "scorm": null,
-            "size": 137945,
-            "sort": 0,
-            "source": "",
-            "status": "ready",
-            "third_part_referrer_id": 0,
-            "thumbnail": null,
+      "before": {
+        "source_id": 1204486,
+        "course_id": 105089,
+        "course_name": "智能控制技术",
+        "course_code": "(2026-2027-1)-CSE3024M-0095027-1",
+        "title": "期末大作业",
+        "type": "homework",
+        "end_time": "2027-01-17T15:59:00Z",
+        "is_locked": false,
+        "detail_text": null,
+        "attachment_names": [
+          "期末大作业 - 2026-2027.pdf"
+        ],
+        "attachment_refs": [
+          {
+            "id": 22675032,
+            "upload_id": null,
+            "name": "期末大作业 - 2026-2027.pdf",
+            "filename": null,
+            "file_name": null,
+            "title": null,
+            "url": null,
+            "download_url": null,
+            "size": 117139,
+            "mime_type": null,
+            "content_type": null,
             "type": "document",
-            "updated_at": "2026-11-29T08:58:19Z",
-            "video_src_type": "video/mp4"
+            "detected_name": "期末大作业 - 2026-2027.pdf"
           }
-        }
-      ],
-      "downloaded_attachments": [
-        {
-          "upload_id": 23110171,
-          "name": "模糊控制作业 - 2026-2027.pdf",
-          "repo_path": "course_materials/智能控制技术/homework/1204494/模糊控制作业 - 2026-2027.pdf",
-          "bytes": 137945
-        }
-      ],
-      "detail_fetch_error": null,
-      "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204494"
+        ],
+        "attachment_contexts": [
+          {
+            "path": "$.uploads[0].name",
+            "filename": "期末大作业 - 2026-2027.pdf",
+            "container": {
+              "allow_aliyun_office_view": false,
+              "allow_download": true,
+              "allow_private_wps_office_view": true,
+              "audio": null,
+              "can_auto_relate_knowledge_node": false,
+              "created_at": "2026-11-08T10:23:26Z",
+              "created_by_id": 4238,
+              "deleted": false,
+              "enable_set_h5_courseware_completion": true,
+              "id": 22675032,
+              "is_cc_video": false,
+              "key": "abca435d186387b1519073a8fe5160ae6d0ba6e8",
+              "link": null,
+              "name": "期末大作业 - 2026-2027.pdf",
+              "origin_allow_download": true,
+              "owner_id": 0,
+              "reference_id": 18715553,
+              "referenced_at": "2026-11-08T10:23:34Z",
+              "scorm": null,
+              "size": 117139,
+              "sort": 0,
+              "source": "",
+              "status": "ready",
+              "third_part_referrer_id": 0,
+              "thumbnail": null,
+              "type": "document",
+              "updated_at": "2026-11-08T10:23:26Z",
+              "video_src_type": "video/mp4"
+            }
+          }
+        ],
+        "downloaded_attachments": [
+          {
+            "upload_id": 22675032,
+            "name": "期末大作业 - 2026-2027.pdf",
+            "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027.pdf",
+            "bytes": 117139
+          }
+        ],
+        "detail_fetch_error": null,
+        "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204486"
+      },
+      "after": {
+        "source_id": 1204486,
+        "course_id": 105089,
+        "course_name": "智能控制技术",
+        "course_code": "(2026-2027-1)-CSE3024M-0095027-1",
+        "title": "期末大作业",
+        "type": "homework",
+        "end_time": "2027-01-17T15:59:00Z",
+        "is_locked": false,
+        "detail_text": null,
+        "attachment_names": [
+          "期末大作业 - 2026-2027.pdf"
+        ],
+        "attachment_refs": [
+          {
+            "id": 22675032,
+            "upload_id": null,
+            "name": "期末大作业 - 2026-2027.pdf",
+            "filename": null,
+            "file_name": null,
+            "title": null,
+            "url": null,
+            "download_url": null,
+            "size": 117139,
+            "mime_type": null,
+            "content_type": null,
+            "type": "document",
+            "detected_name": "期末大作业 - 2026-2027.pdf"
+          }
+        ],
+        "attachment_contexts": [
+          {
+            "path": "$.uploads[0].name",
+            "filename": "期末大作业 - 2026-2027.pdf",
+            "container": {
+              "allow_aliyun_office_view": false,
+              "allow_download": true,
+              "allow_private_wps_office_view": true,
+              "audio": null,
+              "can_auto_relate_knowledge_node": false,
+              "created_at": "2026-11-08T10:23:26Z",
+              "created_by_id": 4238,
+              "deleted": false,
+              "enable_set_h5_courseware_completion": true,
+              "id": 22675032,
+              "is_cc_video": false,
+              "key": "abca435d186387b1519073a8fe5160ae6d0ba6e8",
+              "link": null,
+              "name": "期末大作业 - 2026-2027.pdf",
+              "origin_allow_download": true,
+              "owner_id": 0,
+              "reference_id": 18715553,
+              "referenced_at": "2026-11-08T10:23:34Z",
+              "scorm": null,
+              "size": 117139,
+              "sort": 0,
+              "source": "",
+              "status": "ready",
+              "third_part_referrer_id": 0,
+              "thumbnail": null,
+              "type": "document",
+              "updated_at": "2026-11-08T10:23:26Z",
+              "video_src_type": "video/mp4"
+            }
+          }
+        ],
+        "downloaded_attachments": [
+          {
+            "upload_id": 22675032,
+            "name": "期末大作业 - 2026-2027.pdf",
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/abca435d186387b1519073a8fe5160ae6d0ba6e8?timestamp=1796054400&nonce=25e4677233c94973880d26d00c728b5d&token=e3253e77f3e0195ca7d3d8e83f5fc3e7&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x7836c0d10590>, 'Connection to tcmedia.zju.edu.cn timed out. (connect timeout=60"
+          }
+        ],
+        "detail_fetch_error": null,
+        "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204486"
+      }
     }
   ],
-  "updated": [],
-  "removed": [
-    {
-      "source_id": 1158568,
-      "course_id": 99632,
-      "course_name": "人工智能与机器学习",
-      "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
-      "title": "HW 11",
-      "type": "homework",
-      "end_time": "2026-12-03T02:00:00Z",
-      "is_locked": false,
-      "detail_text": "假设你需要设计一个基于大模型的“智能家庭管家” 智能体，其核心功能是通过自然语言交互接收用户指令（如 “准备晚餐”“调节家居环境”“处理突发安全警报”等），并自主协调家电设备（冰箱、烤箱、空调等）、调用外部服务（外卖、维修、急救等）完成任务。 请结合智能体的核心特性和任务规划逻辑，回答以下问题： Ø 该智能体需要包含哪些核心模块（如感知、记忆、推理等）？每个模块的具体功能是什么？模块之间如何协同工作以实现“准备晚餐” 这类复杂任务（需描述从指令接收到任务完成的完整流程）？ Ø 当遇到冲突场景（如用户同时下达 “打开空调制冷” 和 “关闭所有窗户”的矛盾指令），或突发未知情况（如烤箱故障导致烹饪中断）时，智能体应如何通过 “自我反思” 和 “记忆增强” 机制调整策略？ Ø 若引入多智能体协作模式（如厨房子智能体、安防子智能体、环境调节子智能体），如何设计它们的通信协议和协作策略，以提升整体系统的效率和鲁棒性？",
-      "attachment_names": [],
-      "attachment_refs": [],
-      "attachment_contexts": [],
-      "downloaded_attachments": [],
-      "detail_fetch_error": null,
-      "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1158568"
-    }
-  ]
+  "removed": []
 }
