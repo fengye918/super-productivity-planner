@@ -1,5 +1,23 @@
 {
   "added": [],
   "updated": [],
-  "removed": []
+  "removed": [
+    {
+      "source_id": 1158570,
+      "course_id": 99632,
+      "course_name": "人工智能与机器学习",
+      "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
+      "title": "HW 12",
+      "type": "homework",
+      "end_time": "2026-12-10T04:00:00Z",
+      "is_locked": false,
+      "detail_text": "4.1请简述数学中广义的“博弈论”与AI中通常研究的“对抗搜索问题（博弈）”在定义上有什么主要区别？ 4.2极大极小（Minimax）算法的核心思想是什么？它对你的对手做出了一个怎样的关键假设？ 4.3如何对双人博弈问题进行数学建模和纳什均衡求解？ 4.4为什么说α-β剪枝算法是Minimax算法的优化？请描述剪枝发生的条件（即α和β值需要满足什么关系）？ 4.5什么是“水平线效应”？为了缓解这个问题，PPT中提到的“静止搜索”（Quiescence Search）是如何工作的？ 4.6多智能体博弈和多智能体强化学习的关系是什么？",
+      "attachment_names": [],
+      "attachment_refs": [],
+      "attachment_contexts": [],
+      "downloaded_attachments": [],
+      "detail_fetch_error": null,
+      "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1158570"
+    }
+  ]
 }
