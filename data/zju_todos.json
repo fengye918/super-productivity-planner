@@ -78,6 +78,23 @@
       "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204494"
     },
     {
+      "source_id": 1218723,
+      "course_id": 102820,
+      "course_name": "毛泽东思想和中国特色社会主义理论体系概论",
+      "course_code": "(2026-2027-1)-MARX3001G-0021329-1",
+      "title": "以小组为单位提交视频一份",
+      "type": "homework",
+      "end_time": "2026-12-21T15:59:00Z",
+      "is_locked": false,
+      "detail_text": null,
+      "attachment_names": [],
+      "attachment_refs": [],
+      "attachment_contexts": [],
+      "downloaded_attachments": [],
+      "detail_fetch_error": null,
+      "source_url": "https://courses.zju.edu.cn/course/102820/learning-activity#/1218723"
+    },
+    {
       "source_id": 1218563,
       "course_id": 105782,
       "course_name": "信息安全导论",
@@ -280,8 +297,7 @@
         {
           "upload_id": 22675032,
           "name": "期末大作业 - 2026-2027.pdf",
-          "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027.pdf",
-          "bytes": 117139
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/abca435d186387b1519073a8fe5160ae6d0ba6e8?timestamp=1796626800&nonce=c3090a14e5534a1a9c4027e84b3ff583&token=753df28f50c7b022cf0c33a81ffb4df0&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x786e26b1cc50>, 'Connection to tcmedia.zju.edu.cn timed out. (connect timeout=60"
         }
       ],
       "detail_fetch_error": null,
