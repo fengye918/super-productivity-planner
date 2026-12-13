@@ -1,0 +1,136 @@
+\documentclass[UTF8,a4paper,11pt,scheme=chinese,fontset=none]{ctexart}
+\usepackage[a4paper,top=19mm,bottom=19mm,left=22mm,right=22mm]{geometry}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage{amsmath,amssymb,booktabs,array,tabularx,tikz,xcolor,fancyhdr}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{24364A}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3pt}
+\linespread{1.13}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 传感与检测}\fancyhead[R]{\small 第3章\quad 书后习题（第三版）}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\newcommand{\qtitle}[1]{\par\vspace{5pt}\noindent{\sffamily\bfseries\large\color{ink}#1}\par\vspace{2pt}}
+\newcommand{\step}[1]{\par\noindent\textbf{#1}\quad}
+\begin{document}
+\begin{center}
+{\LARGE\sffamily\bfseries 传感与检测\quad 作业参考解答}\\[5pt]
+{\small 教材第三版 P238：3.13、3.14、3.15\quad｜\quad 2026年12月}
+\end{center}
+\qtitle{3.13\quad 压力表的选型}
+已知正常工作压力 $p=1.1\sim1.6\,\mathrm{MPa}$，要求就地指示，测量误差不大于被测压力的 $\pm5\%$。
+
+\step{（1）仪表类型} 空压机缓冲器内介质为空气，压力较高，且缓冲器使压力相对平稳；工艺仅要求就地指示，故选用普通弹簧管（波登管）压力表。
+
+\step{（2）示值范围} 设压力表测量范围为 $0\sim p_{\mathrm{FS}}$。按稳定压力测量的选表原则，最大工作压力不超过量程的 $3/4$，最小工作压力不低于量程的 $1/3$，则
+\[
+\begin{aligned}
+1.6&\leq \tfrac34 p_{\mathrm{FS}}, & p_{\mathrm{FS}}&\geq \tfrac{1.6}{0.75}=2.133\,\mathrm{MPa},\\
+1.1&\geq \tfrac13 p_{\mathrm{FS}}, & p_{\mathrm{FS}}&\leq 3\times1.1=3.3\,\mathrm{MPa}.
+\end{aligned}
+\]
+按标准量程序列选取 $p_{\mathrm{FS}}=2.5\,\mathrm{MPa}$，即示值范围为 $0\sim2.5\,\mathrm{MPa}$。
+
+\step{（3）准确度等级} 最大允许绝对误差随被测压力增大而增大，因此应按最不利的最小工作压力计算：
+\[
+|\Delta p|_{\mathrm{allow}}=1.1\times5\%=0.055\,\mathrm{MPa}.
+\]
+设准确度等级为 $k$，则压力表的最大允许基本误差为 $k\%\times p_{\mathrm{FS}}$，须满足
+\[
+\frac{k}{100}\times 2.5\leq0.055\quad\Rightarrow\quad k\leq2.2.
+\]
+按课程采用的准确度等级系列，选取 $1.5$ 级。校验：$|\Delta p|_{\max}=0.015\times2.5=0.0375\,\mathrm{MPa}$，最不利相对误差为 $0.0375/1.1\times100\%=3.41\%<5\%$，满足全工作范围要求。
+
+\noindent\textbf{答：}选用普通弹簧管压力表，示值范围 $0\sim2.5\,\mathrm{MPa}$，准确度等级 $1.5$ 级。
+
+\newpage
+\qtitle{3.14\quad 液体密度对液位测量的影响}
+在其他测量条件不变的情况下，应区分密度直接进入测量关系与通过其他物性参数产生的间接影响。八类仪表的分析见下表。\par
+\medskip
+\noindent{\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{\linewidth}{@{}p{36mm}p{23mm}X@{}}
+\toprule
+仪表类型 & 密度影响 & 原因\\\midrule
+（1）玻璃液位计 & 无直接影响 & 连通器原理；同一液体、两侧气相压力相等，平衡时液面等高。\\
+（2）浮力式液位计 & 有 & $F_b=\rho g V_{\rm sub}$。浮筒受力随密度而变；浮子浸没深度也随密度变化。\\
+（3）差压式液位计 & 有 & $\Delta p=\rho gH$（不计固定附加差压），相同液位下密度变化会改变差压。\\
+（4）电容式液位计 & 无直接影响 & 电容量取决于电极几何、液位和介电常数；密度若引起介电常数变化，可间接影响读数。\\
+（5）超声波液位计 & 无直接影响 & 常用顶部非接触式由气相声速及回波往返时间测距；液体密度不直接进入测距式，反射强度可能受声阻抗影响。\\
+（6）射线式液位计 & 有 & $I=I_0\exp(-\mu_m\rho l)$，$\mu_m$ 为质量衰减系数，$l$ 为射线在液体内的路径长度；密度改变衰减强度。\\
+（7）雷达式液位计 & 无直接影响 & 由电磁波传播时间或等效测距关系得到液位；介电常数影响回波强度，而非直接以密度换算液位。\\
+（8）磁致伸缩式液位计 & 有（浮子式） & 磁浮子位置由浮力平衡决定；$mg=\rho gV_{\rm sub}$，密度改变浸没深度，使浮子位置与实际液面间偏差变化。\\
+\bottomrule
+\end{tabularx}}\par\medskip
+\noindent\textbf{答：}直接受液体密度影响的是（2）、（3）、（6）、（8）（按常用磁浮子结构）。其中差压式和变浮力式的影响尤为直接；电容式等其他仪表仍可能因相关物性变化产生间接误差。
+
+\newpage
+\qtitle{3.15\quad 双法兰差压变送器的量程与迁移量}
+已知 $\rho=1200\,\mathrm{kg/m^3}$，$H=0\sim0.950\,\mathrm{m}$，$H_0=1.800\,\mathrm{m}$，$\rho_1=950\,\mathrm{kg/m^3}$，取 $g=9.81\,\mathrm{m/s^2}$。
+
+\begin{center}
+\begin{tikzpicture}[x=0.92cm,y=0.57cm,>=Latex, font=\small]
+\fill[blue!9] (0,0.2) rectangle (3,2.4);
+\draw[thick] (0,0.2) rectangle (3,4.7);
+\draw[dashed] (0,2.4)--(3,2.4);
+\node at (1.5,3.55) {气相压力 $p_0$};
+\node at (1.5,1.3) {液体 $\rho$};
+\draw[thick] (3,4.2) rectangle (3.42,4.5);
+\draw[thick] (3,0.8) rectangle (3.42,1.1);
+\draw[thick] (3.42,4.35) -- (4.1,4.35) -- (4.1,2.25) -- (5.12,2.25);
+\draw[thick] (3.42,.95)--(6.4,.95)--(6.4,2.25)--(5.92,2.25);
+\draw[thick] (5.12,1.98) rectangle (5.92,2.52);
+\draw (5.52,1.98)--(5.52,2.52);
+\node at (5.32,2.25) {$-$};\node at (5.72,2.25) {$+$};
+\node[above] at (5.52,2.52) {差压变送器};
+\node[right] at (4.1,3.8) {$\rho_1$};
+\node[below] at (4.9,.95) {$\rho_1$};
+\draw[thin,dashed] (-1.1,4.35)--(0,4.35) (-1.1,.95)--(0,.95) (-.45,2.4)--(0,2.4);
+\draw[<->] (-.95,.95)--node[left]{$H_0$}(-.95,4.35);
+\draw[<->] (-.35,.95)--node[left]{$H$}(-.35,2.4);
+\end{tikzpicture}\\[-1pt]
+{\small 图 1\quad 双法兰差压液位测量（按题图重绘，示意非比例）}
+\end{center}
+\step{（1）建立差压方程} 设下法兰中心高度为 $z=0$，上法兰中心为 $H_0$，变送器中心为 $z_t$，向上为正。忽略气相静压差，两侧毛细管均充满同密度硅油。则
+\[
+\begin{aligned}
+p_+&=p_0+\rho gH-\rho_1gz_t,\\
+p_-&=p_0+\rho_1g(H_0-z_t),\\
+\Delta p&=p_+-p_-=\rho gH-\rho_1gH_0.
+\end{aligned}
+\]
+\step{（2）确定量程与迁移量} 液位从 $0$ 变化至 $0.950\,\mathrm{m}$ 时，差压变化量（量程）为
+\[
+\begin{aligned}
+S&=\rho g(H_{\max}-H_{\min})=1200\times9.81\times0.950\\
+ &=11183.4\,\mathrm{Pa}=11.1834\,\mathrm{kPa}.
+\end{aligned}
+\]
+当 $H=0$ 时，变送器输入的附加差压为
+\[
+\begin{aligned}
+\Delta p_{\min}&=-\rho_1gH_0=-950\times9.81\times1.800\\
+&=-16775.1\,\mathrm{Pa}=-16.7751\,\mathrm{kPa}.
+\end{aligned}
+\]
+因此需进行负迁移，迁移量的绝对值为 $16.7751\,\mathrm{kPa}$，带符号的零点迁移量为 $-16.7751\,\mathrm{kPa}$。
+
+\step{（3）确定实际测量范围} 当 $H=0.950\,\mathrm m$ 时，
+\[
+\begin{aligned}
+\Delta p_{\max}&=\rho g H_{\max}-\rho_1gH_0\\
+&=11183.4-16775.1=-5591.7\,\mathrm{Pa}=-5.5917\,\mathrm{kPa}.
+\end{aligned}
+\]
+迁移前后的量程均为 $11.1834\,\mathrm{kPa}$，仅零点位置改变。迁移百分比为
+\[
+\frac{-16.7751}{11.1834}\times100\%=-150\%.
+\]
+
+\noindent\textbf{答：}变送器量程为 $11.18\,\mathrm{kPa}$；应作负迁移，迁移量为 $16.78\,\mathrm{kPa}$（带符号为 $-16.78\,\mathrm{kPa}$，即 $-150\%$）；迁移后测量范围为 $-16.78\sim-5.59\,\mathrm{kPa}$。
+
+\smallskip
+\noindent\textbf{注：}若变送器为 $4\sim20\,\mathrm{mA}$ 输出，则分别将上述差压下限与上限标定为 $4\,\mathrm{mA}$ 和 $20\,\mathrm{mA}$。变送器安装高度 $z_t$ 在差压表达式中相消，固定法兰高差 $H_0$ 不变时，迁移量不随变送器安装高度变化。
+\end{document}
