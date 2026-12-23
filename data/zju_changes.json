@@ -1,26 +1,25 @@
 {
-  "added": [
-    {
-      "source_id": 1223088,
-      "course_id": 101919,
-      "course_name": "过程控制工程",
-      "course_code": "(2026-2027-1)-CSE3003M-0005416-1A",
-      "title": "期末控制系统设计大作业",
-      "type": "homework",
-      "end_time": "2027-01-06T15:59:00Z",
-      "is_locked": false,
-      "detail_text": "个人大作业和小组大作业。其中小组大作业组长提交即可。作业包括：ppt和word说明。",
-      "attachment_names": [],
-      "attachment_refs": [],
-      "attachment_contexts": [],
-      "downloaded_attachments": [],
-      "detail_fetch_error": null,
-      "source_url": "https://courses.zju.edu.cn/course/101919/learning-activity#/1223088"
-    }
-  ],
+  "added": [],
   "updated": [
     {
       "before": {
+        "source_id": 1204496,
+        "course_id": 105089,
+        "course_name": "智能控制技术",
+        "course_code": "(2026-2027-1)-CSE3024M-0095027-1",
+        "title": "神经网络控制作业",
+        "type": "homework",
+        "end_time": "2027-01-04T15:59:00Z",
+        "is_locked": false,
+        "detail_text": null,
+        "attachment_names": [],
+        "attachment_refs": [],
+        "attachment_contexts": [],
+        "downloaded_attachments": [],
+        "detail_fetch_error": "ReadTimeout: HTTPSConnectionPool(host='courses.zju.edu.cn', port=443): Read timed out. (read timeout=30)",
+        "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204496"
+      },
+      "after": {
         "source_id": 1204496,
         "course_id": 105089,
         "course_name": "智能控制技术",
@@ -96,23 +95,6 @@
         ],
         "detail_fetch_error": null,
         "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204496"
-      },
-      "after": {
-        "source_id": 1204496,
-        "course_id": 105089,
-        "course_name": "智能控制技术",
-        "course_code": "(2026-2027-1)-CSE3024M-0095027-1",
-        "title": "神经网络控制作业",
-        "type": "homework",
-        "end_time": "2027-01-04T15:59:00Z",
-        "is_locked": false,
-        "detail_text": null,
-        "attachment_names": [],
-        "attachment_refs": [],
-        "attachment_contexts": [],
-        "downloaded_attachments": [],
-        "detail_fetch_error": "ReadTimeout: HTTPSConnectionPool(host='courses.zju.edu.cn', port=443): Read timed out. (read timeout=30)",
-        "source_url": "https://courses.zju.edu.cn/course/105089/learning-activity#/1204496"
       }
     },
     {
@@ -186,8 +168,7 @@
           {
             "upload_id": 22675032,
             "name": "期末大作业 - 2026-2027.pdf",
-            "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027.pdf",
-            "bytes": 117139
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/abca435d186387b1519073a8fe5160ae6d0ba6e8?timestamp=1798002000&nonce=b3d0c92aeb154854b67da1344583efd0&token=6b01a51c3742caa1530e3509f5b4bf78&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x7f20c0f1be90>, 'Connection to tcmedia.zju.edu.cn timed out. (connect timeout=60"
           }
         ],
         "detail_fetch_error": null,
@@ -263,7 +244,8 @@
           {
             "upload_id": 22675032,
             "name": "期末大作业 - 2026-2027.pdf",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/abca435d186387b1519073a8fe5160ae6d0ba6e8?timestamp=1798002000&nonce=b3d0c92aeb154854b67da1344583efd0&token=6b01a51c3742caa1530e3509f5b4bf78&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x7f20c0f1be90>, 'Connection to tcmedia.zju.edu.cn timed out. (connect timeout=60"
+            "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027.pdf",
+            "bytes": 117139
           }
         ],
         "detail_fetch_error": null,
