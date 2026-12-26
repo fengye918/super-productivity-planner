@@ -220,7 +220,8 @@
         {
           "upload_id": 23658029,
           "name": "期末大作业 - 2026-2027(1).pdf",
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/b5076c41b299fd29335eb6cc184913efb278219f?timestamp=1798261200&nonce=35a3ede4c20e4dfab58c09557f02737a&token=5b0e9847e6060049178ac4ee7fff8c4a&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027%281%29.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x7fe84d917050>, 'Connection to tcmedia.zju.edu.cn timed out. (connect tim"
+          "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027(1).pdf",
+          "bytes": 116003
         }
       ],
       "detail_fetch_error": null,
@@ -242,23 +243,6 @@
       "downloaded_attachments": [],
       "detail_fetch_error": null,
       "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1158580"
-    },
-    {
-      "source_id": 1158581,
-      "course_id": 99632,
-      "course_name": "人工智能与机器学习",
-      "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
-      "title": "Mo平台个人实验报告pdf提交",
-      "type": "homework",
-      "end_time": "2027-01-14T15:59:00Z",
-      "is_locked": false,
-      "detail_text": "提交1-4次实验的pdf报告（将原来的4个文档拼接成一个pdf文档），不要提交压缩文件",
-      "attachment_names": [],
-      "attachment_refs": [],
-      "attachment_contexts": [],
-      "downloaded_attachments": [],
-      "detail_fetch_error": null,
-      "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1158581"
     }
   ]
 }
