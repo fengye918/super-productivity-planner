@@ -1,5 +1,60 @@
 {
-  "added": [],
-  "updated": [],
+  "added": [
+    {
+      "source_id": 1224061,
+      "course_id": 99632,
+      "course_name": "人工智能与机器学习",
+      "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
+      "title": "演讲视频提交",
+      "type": "homework",
+      "end_time": "2027-01-02T15:59:00Z",
+      "is_locked": false,
+      "detail_text": "每个小组提交4-6分钟的演讲视频，无需露脸，不要提交压缩包",
+      "attachment_names": [],
+      "attachment_refs": [],
+      "attachment_contexts": [],
+      "downloaded_attachments": [],
+      "detail_fetch_error": null,
+      "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1224061"
+    }
+  ],
+  "updated": [
+    {
+      "before": {
+        "source_id": 1158580,
+        "course_id": 99632,
+        "course_name": "人工智能与机器学习",
+        "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
+        "title": "Mo平台大作业",
+        "type": "homework",
+        "end_time": "2027-01-14T15:59:00Z",
+        "is_locked": false,
+        "detail_text": "提交pdf论文，每个人单独提交，并在开头说明自己的小组分工",
+        "attachment_names": [],
+        "attachment_refs": [],
+        "attachment_contexts": [],
+        "downloaded_attachments": [],
+        "detail_fetch_error": null,
+        "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1158580"
+      },
+      "after": {
+        "source_id": 1158580,
+        "course_id": 99632,
+        "course_name": "人工智能与机器学习",
+        "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
+        "title": "Mo平台大作业",
+        "type": "homework",
+        "end_time": "2027-01-14T15:59:00Z",
+        "is_locked": false,
+        "detail_text": "提交pdf论文（不提交PPT），以小组为单位提交，并在论文开头说明自己的小组分工",
+        "attachment_names": [],
+        "attachment_refs": [],
+        "attachment_contexts": [],
+        "downloaded_attachments": [],
+        "detail_fetch_error": null,
+        "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1158580"
+      }
+    }
+  ],
   "removed": []
 }
