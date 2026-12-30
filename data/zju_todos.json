@@ -237,7 +237,8 @@
         {
           "upload_id": 23658029,
           "name": "期末大作业 - 2026-2027(1).pdf",
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/b5076c41b299fd29335eb6cc184913efb278219f?timestamp=1798632000&nonce=95c5fd8824d24aa8902563cd620d9989&token=111df0ad2c06b357fa54ee908784c20c&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027%281%29.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x7f48a0210560>, 'Connection to tcmedia.zju.edu.cn timed out. (connect tim"
+          "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027(1).pdf",
+          "bytes": 116003
         }
       ],
       "detail_fetch_error": null,
