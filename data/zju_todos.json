@@ -1,23 +1,6 @@
 {
   "todos": [
     {
-      "source_id": 1224061,
-      "course_id": 99632,
-      "course_name": "人工智能与机器学习",
-      "course_code": "(2026-2027-1)-CSE3002M-0014045-1",
-      "title": "演讲视频提交",
-      "type": "homework",
-      "end_time": "2027-01-02T15:59:00Z",
-      "is_locked": false,
-      "detail_text": "每个小组提交4-6分钟的演讲视频，无需露脸，不要提交压缩包",
-      "attachment_names": [],
-      "attachment_refs": [],
-      "attachment_contexts": [],
-      "downloaded_attachments": [],
-      "detail_fetch_error": null,
-      "source_url": "https://courses.zju.edu.cn/course/99632/learning-activity#/1224061"
-    },
-    {
       "source_id": 1223088,
       "course_id": 101919,
       "course_name": "过程控制工程",
@@ -104,8 +87,7 @@
         {
           "upload_id": 23658029,
           "name": "期末大作业 - 2026-2027(1).pdf",
-          "repo_path": "course_materials/智能控制技术/homework/1204486/期末大作业 - 2026-2027(1).pdf",
-          "bytes": 116003
+          "error": "ConnectTimeout: HTTPSConnectionPool(host='tcmedia.zju.edu.cn', port=443): Max retries exceeded with url: /download/file/b5076c41b299fd29335eb6cc184913efb278219f?timestamp=1798887600&nonce=b76701f6a65d49ad943b5ef2b898f57f&token=7b72c710cda6ff8d5d3017537e10258a&name=%E6%9C%9F%E6%9C%AB%E5%A4%A7%E4%BD%9C%E4%B8%9A%20-%202026-2027%281%29.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='tcmedia.zju.edu.cn', port=443) at 0x7f1407b192b0>, 'Connection to tcmedia.zju.edu.cn timed out. (connect tim"
         }
       ],
       "detail_fetch_error": null,
